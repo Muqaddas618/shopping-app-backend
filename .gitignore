@@ -1,0 +1,35 @@
+# Database credentials — never push these
+config/database.php
+
+# Admin password file if any
+admin/config.php
+
+# PHP error logs
+*.log
+error_log
+php_errors.log
+
+# XAMPP specific files
+.htpasswd
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Uploaded images (too large for git)
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.gif
+images/*.webp
